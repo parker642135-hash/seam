@@ -25,3 +25,8 @@ barcode: CODE128 | LUMN2148841
 ```
 
 Prefixes: `merchant`, `address`, `item`, `mod`, `meta`, `total`, `em`, `text`, `rule`, `barcode`, `footer`.
+
+## Libraries
+
+- `@zxing/library` reads barcodes that are still partly on the paper.
+- `jsbarcode` redraws linear barcodes. `qrcode` redraws QR codes.
