@@ -2,7 +2,17 @@
 
 Photograph a ripped, creased, or incomplete receipt and rebuild a digital twin: the same alignment, type, logo, and barcode.
 
-The running app is the Seam bench in the Grok preview. This repository is the source for that bench: the studio, the slip renderer, the barcode reader, and the photo transcription.
+Source: https://github.com/parker642135-hash/seam
+
+The built site is on the `gh-pages` branch. GitHub Pages still has to be switched on once (this connection cannot change that setting):
+
+1. Open the repo **Settings → Pages**.
+2. Build and deployment: **Deploy from a branch**.
+3. Branch: **gh-pages**, folder **/(root)**. Save.
+
+The site will be https://parker642135-hash.github.io/seam/
+
+Studio plates, barcode reading, the redrawn twin, editing, and PNG download all run in the browser. Reading the printed lines off your own photo needs the Grok preview, which has the vision reader.
 
 ## What it does
 
