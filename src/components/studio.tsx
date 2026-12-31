@@ -228,12 +228,12 @@ export function Studio() {
   return (
     <main className="mx-auto flex min-h-screen w-full max-w-5xl flex-col gap-8 px-4 py-8 pb-28 sm:px-6 sm:py-12">
       <header className="flex items-baseline justify-between gap-4">
-        <p className="font-display text-3xl leading-none tracking-tight">Seam</p>
+        <p className="font-display text-2xl font-semibold leading-none tracking-tight">Seam</p>
         <p className="text-sm text-mute">Receipt conservation</p>
       </header>
 
       <section className="flex max-w-2xl flex-col gap-4">
-        <h1 className="font-display text-4xl leading-tight tracking-tight sm:text-5xl">
+        <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
           Copy a torn receipt, whole.
         </h1>
         <p className="max-w-xl text-base leading-relaxed text-mute">
@@ -294,7 +294,7 @@ export function Studio() {
       <section className="flex flex-col gap-4" aria-live="polite">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <h2 className="font-display text-2xl tracking-tight">On the bench</h2>
+            <h2 className="font-display text-xl font-semibold tracking-tight">On the bench</h2>
             <p className="text-sm text-mute">{damage}</p>
           </div>
           <div className="flex gap-2" role="tablist" aria-label="Compare">
@@ -337,7 +337,7 @@ export function Studio() {
           {view !== "photo" && (
             <figure className="flex flex-col gap-2">
               <figcaption className="text-sm text-mute">Digital twin</figcaption>
-              <div className="flex justify-center rounded-xl bg-bed-raised px-4 py-6">
+              <div className="flex justify-center rounded-md border border-line bg-bed-raised px-4 py-6">
                 {showTwin ? (
                   <img
                     src={twinUrl ?? undefined}
